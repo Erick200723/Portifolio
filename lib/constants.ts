@@ -1,5 +1,3 @@
-import { Cpu, Layers } from "lucide-react";
-import type { LucideIcon } from "lucide-react";
 import type { ElegantCarouselSlide } from "@/components/ui/elegant-carousel";
 
 /* ---------- Stack Técnica ---------- */
@@ -45,35 +43,6 @@ export const CORE_STACK_IMG = {
   alt: "Core Stack",
 } as const;
 
-/* ---------- Projetos ---------- */
-
-export interface OtherProject {
-  icon: LucideIcon;
-  title: string;
-  problem: string;
-  description: string;
-  tags: string[];
-}
-
-export const OTHER_PROJECTS: OtherProject[] = [
-  {
-    icon: Layers,
-    title: "ClassFlow",
-    problem: "Multi-tenant & isolamento de dados",
-    description:
-      "Plataforma educacional multi-tenant com isolamento lógico por escola, rate limits por tenant e filas para processamento de notas em lote sem degradar o tempo de resposta.",
-    tags: ["Multi-tenant", "Rate Limits", "Filas"],
-  },
-  {
-    icon: Cpu,
-    title: "CINTEDI",
-    problem: "Infra & disponibilidade",
-    description:
-      "Sistema acadêmico com foco em infraestrutura resiliente: deploy containerizado, health checks, backups automatizados do PostgreSQL e observabilidade básica de ponta a ponta.",
-    tags: ["Docker", "PostgreSQL", "Infra"],
-  },
-];
-
 /* ---------- Certificados ---------- */
 
 export interface Certificate {
@@ -86,6 +55,22 @@ export interface Certificate {
 }
 
 export const CERTIFICATES: Certificate[] = [
+  {
+    shortTitle: "Cybersecurity",
+    title: "Cibersegurança do Zero à Prática",
+    institution: "Santander Open Academy",
+    year: "2026",
+    pdf: "/certificados/santander-ciberseguranca.png",
+    thumb: "/certificados/thumbs/santander-ciberseguranca.png",
+  },
+  {
+    shortTitle: "Linux RH104",
+    title: "Getting Started with Linux Fundamentals (RH104)",
+    institution: "Red Hat Training",
+    year: "2026",
+    pdf: "/certificados/RedHat_RH104_Linux_Fundamentals.pdf",
+    thumb: "/certificados/thumbs/RedHat_RH104_Linux_Fundamentals.png",
+  },
   {
     shortTitle: "Mobile Dev",
     title: "Mobile Developer Bootcamp",
@@ -129,7 +114,7 @@ export const CERTIFICATES: Certificate[] = [
   {
     shortTitle: "Linux",
     title: "Linux Essentials",
-    institution: "IFPB · Cisco Networking Academy",
+    institution: "Cisco Networking Academy · NDG",
     year: "2026",
     pdf: "/certificados/Linux_Essentials_certificate_leandro-gabriel-academico-ifpb-edu-br_4aaebe9d-8624-46e0-9a20-0a1d22f5cb6b.pdf",
     thumb:
@@ -164,6 +149,24 @@ export const SOFIA_SLIDES: ElegantCarouselSlide[] = [
     accent: "#a78bfa",
     imageUrl: "/imgs/sofia/Captura%20de%20Tela%20(2539).png",
   },
+  {
+    title: "Totem em Operação",
+    subtitle: "Android / Tauri na recepção",
+    description:
+      "Seleção de serviços e retirada de senha no totem Android, sincronizado em tempo real com a API.",
+    accent: "#a78bfa",
+    imageUrl: "/imgs/sofia/sofiaBomile.jpeg",
+    fit: "contain",
+  },
+  {
+    title: "App Sofia Totem",
+    subtitle: "APK instalado no dispositivo",
+    description:
+      "Aplicativo Android/Totem em Tauri instalado no aparelho, com CORS nativo e conexão direta à API.",
+    accent: "#818cf8",
+    imageUrl: "/imgs/sofia/sofiamobile.jpeg",
+    fit: "contain",
+  },
 ];
 
 export const CINTEDI_SLIDES: ElegantCarouselSlide[] = [
@@ -190,5 +193,107 @@ export const CINTEDI_SLIDES: ElegantCarouselSlide[] = [
       "Visão geral de inscrições, modalidades e exportação de relatórios.",
     accent: "#f87171",
     imageUrl: "/imgs/cintedi/Captura%20de%20Tela%20(2525).png",
+  },
+];
+
+export const LABPROSANGUE_SLIDES: ElegantCarouselSlide[] = [
+  {
+    title: "Laboratório e Centro Médico",
+    subtitle: "Portal público",
+    description:
+      "Homepage com atalho para resultados de exames e solicitação de agendamento online.",
+    accent: "#fb7185",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3198).png",
+  },
+  {
+    title: "Unidades e localização",
+    subtitle: "Campina Grande e Catolé",
+    description:
+      "Cards de unidades com endereço, telefone e acesso direto ao mapa.",
+    accent: "#fb7185",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3199).png",
+  },
+  {
+    title: "Catálogo de exames",
+    subtitle: "195 exames pesquisáveis",
+    description:
+      "Busca por nome, filtro alfabético e orientações de preparo para cada exame.",
+    accent: "#f43f5e",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3200).png",
+  },
+  {
+    title: "Agendamento de consultas",
+    subtitle: "Centro médico",
+    description:
+      "Especialidades disponíveis com solicitação de agendamento direto pelo site.",
+    accent: "#f43f5e",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3202).png",
+  },
+  {
+    title: "Institucional",
+    subtitle: "Quem Somos",
+    description:
+      "História, credibilidade e estrutura do laboratório com foco no atendimento humanizado.",
+    accent: "#fb7185",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3201).png",
+  },
+  {
+    title: "Painel administrativo",
+    subtitle: "Acesso restrito",
+    description:
+      "Autenticação da equipe para gerenciar conteúdo, exames e unidades do sistema.",
+    accent: "#e11d48",
+    imageUrl: "/imgs/Labprosangue/Captura%20de%20Tela%20(3203).png",
+  },
+];
+
+export const MEDICALAB_SLIDES: ElegantCarouselSlide[] = [
+  {
+    title: "Distribuidora B2B",
+    subtitle: "Landing de impacto",
+    description:
+      "Homepage com navegação completa, área do cliente e acesso rápido ao orçamento.",
+    accent: "#f87171",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3193).png",
+  },
+  {
+    title: "Uma marca, três frentes",
+    subtitle: "Diferenciais",
+    description:
+      "Catálogo, qualidade, atendimento e logística apresentados em carrossel interativo.",
+    accent: "#f87171",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3194).png",
+  },
+  {
+    title: "Catálogo de produtos",
+    subtitle: "Itens com SKU e ANVISA",
+    description:
+      "Grade de produtos com registro ANVISA e adição ao orçamento em um clique.",
+    accent: "#ef4444",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3195).png",
+  },
+  {
+    title: "Filtros e vitrine",
+    subtitle: "Catálogo inteligente",
+    description:
+      "Busca por nome ou SKU, filtros por categoria e marca, ordenação e vitrine de destaque.",
+    accent: "#ef4444",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3196).png",
+  },
+  {
+    title: "Marcas que representamos",
+    subtitle: "Fabricantes parceiras",
+    description:
+      "Vitrine das marcas homologadas com produtos organizados por segmento.",
+    accent: "#f87171",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3197).png",
+  },
+  {
+    title: "Gestão de catálogo",
+    subtitle: "Painel administrativo",
+    description:
+      "Área restrita para administradores gerenciarem produtos, conteúdo e orçamentos.",
+    accent: "#dc2626",
+    imageUrl: "/imgs/Medicalab/Captura%20de%20Tela%20(3204).png",
   },
 ];

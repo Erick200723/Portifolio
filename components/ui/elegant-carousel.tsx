@@ -11,6 +11,8 @@ export interface ElegantCarouselSlide {
   description: string;
   accent: string;
   imageUrl: string;
+  /** "contain" exibe a imagem inteira (útil para prints mobile em pé). */
+  fit?: "cover" | "contain";
 }
 
 interface ElegantCarouselProps {
@@ -87,6 +89,7 @@ export function ElegantCarousel({
             aria-hidden={i !== index}
             className={cn(
               "absolute inset-0 transition-opacity duration-700 ease-out",
+              s.fit === "contain" && "bg-black",
               i === index ? "z-10 opacity-100" : "z-0 opacity-0"
             )}
           >
@@ -95,7 +98,7 @@ export function ElegantCarousel({
               alt={s.title}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
+              className={s.fit === "contain" ? "object-contain" : "object-cover"}
               priority={i === 0}
             />
           </div>
